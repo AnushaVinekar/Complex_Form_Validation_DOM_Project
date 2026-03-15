@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+<title>Form Validation Project</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h1>Complex Form Validation</h1>
+
+<button onclick="showPage('home')">Home</button>
+<button onclick="showPage('register')">Register</button>
+<button onclick="showPage('about')">About</button>
+
+<div id="homePage">
+<h2>Home</h2>
+<p>Welcome to the Form Validation Project</p>
+</div>
+
+<div id="registerPage" style="display:none">
+
+<h2>User Registration</h2>
+
+<form id="form">
+
+<input type="text" id="name" placeholder="Enter Name" required>
+<br><br>
+
+<input type="email" id="email" placeholder="Enter Email" required>
+<br><br>
+
+<input type="password" id="password" placeholder="Enter Password">
+<p id="passwordMessage"></p>
+
+<button type="submit">Register</button>
+
+</form>
+
+<div id="successMessage"></div>
+
+</div>
+
+<div id="aboutPage" style="display:none">
+<h2>About</h2>
+<p>This project demonstrates DOM manipulation.</p>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
